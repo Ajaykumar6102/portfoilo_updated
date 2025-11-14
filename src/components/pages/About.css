@@ -1,0 +1,44 @@
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 5rem;
+    margin: 3rem;
+}
+
+
+.about img{
+    width: 60%;
+    height: 80%;
+    border-radius: 2rem;
+
+}
+
+.about p{
+    font-size: 1.5rem;
+    max-width: 600px;
+    color: gold;
+    text-align: center;
+    font-family: 'italic';
+}
+
+@media (max-width: 720px){
+    .about{
+        flex-direction: column;
+        gap: 2rem;
+        margin: 1rem;
+        height: auto;
+    }
+
+    img{
+        width: 40%;
+        height: 60%;
+        margin-top: 2rem;
+    }
+
+    .about p{
+        font-size: 1rem;
+        width: 90%;
+    }
+}

@@ -1,0 +1,48 @@
+.certificate{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    width: 100%;
+}
+
+.certificate-content{
+    width: 80%;
+    height: auto;
+    margin: 2rem;
+    display: flex;  
+    background-color: grey;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.certificate-content a img{
+    width: 80%;
+    height: 50%;
+    margin: 10%;
+}
+
+.certificate-content div{
+    color: white;
+    font-size: 1.2rem;
+    text-align: center;
+    width: 80%;
+    margin-bottom: 2rem;
+}
+
+
+@media (max-width: 720px){
+    .certificate{
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .certificate-content{
+        width: 80%;
+        margin-left: 10%;
+        /* background-color: lightpink; */
+    }
+
+}

@@ -1,0 +1,31 @@
+.home1{
+    display: flex;
+    gap: 2rem;
+}
+
+.home img{
+    width: 50%;
+    height: auto;
+    margin-top: 1rem;
+    margin-left: 1rem;
+}
+.home1 p{
+    font-size: 1.5rem;
+    margin: 2rem;
+    text-align: center;
+}
+
+@media (max-width: 720px){
+    .home1{
+        flex-direction: column;
+        align-items: center;
+    }
+    .home1 img{
+        width: 90%;
+    }
+
+    .home1 p{
+        font-size: 1rem;
+        color: blue;
+    }
+}

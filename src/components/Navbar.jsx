@@ -29,7 +29,7 @@ const Navbar = () => {
             <li><a href="#academics">Academics</a></li>
             <li><a href="#certificate">Certificate</a></li>
             <li><a href="#resume">Resume</a></li>
-            <li><a href="#contact">Contact</a></li>
+            {/* <li><a href="#contact">Contact</a></li> */}
         </ul>
       </div>
         
